@@ -143,6 +143,10 @@
   .contact dd a{color:var(--text); text-decoration:none; border-bottom:1px solid var(--cyan-dim);}
   .contact dd a:hover{color:var(--cyan);}
   .contact .note-line{font-size:13px; color:var(--text-dim); margin:0 0 20px; line-height:1.7;}
+  .gmap-qr{display:flex; align-items:center; gap:18px; margin:26px 0 4px;}
+  .gmap-qr img{width:148px; height:148px; border-radius:14px; background:#fff; padding:5px; display:block;}
+  .gmap-qr p{font-size:13px; color:var(--text-dim); line-height:1.8; margin:0;}
+  @media (max-width:560px){ .gmap-qr{flex-direction:column; align-items:flex-start;} }
   @media (max-width:560px){ .contact dl{grid-template-columns:1fr; gap:4px;} .contact dt{padding-top:12px;} }
 
   footer{padding:32px 0; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;
@@ -365,6 +369,11 @@
       </dl>
       <a class="btn primary" href="mailto:takumikougyou.1105@gmail.com?subject=%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせる</a>
       <a class="btn ghost" href="tel:+81368056474">電話をかける</a>
+      <div class="gmap-qr">
+        <a href="https://local.google.com/place?placeid=ChIJba5OGQD3GGARYrRyAoLzJ1A&utm_medium=noren&utm_source=gbp&utm_campaign=2026" target="_blank" rel="noopener"><img src="/gbp-qr.svg" alt="Googleマップで合同会社匠工業のクチコミを見るQRコード" width="148" height="148" loading="lazy"></a>
+        <p>GoogleマップのクチコミはこちらのQRコードから。<br>スマートフォンで読み取ると、会社情報とクチコミのページが開きます。</p>
+      </div>
+
 
       <div class="inq" id="inq">
         <h3>フォームから問い合わせる</h3>
